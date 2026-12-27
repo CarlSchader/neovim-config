@@ -45,6 +45,8 @@ vim.keymap.set("i", "jk", "<ESC>", { desc = "Exit insert mode overload" })
 
 vim.keymap.set("n", ";", ":", { desc = "Semi-colon also works for commands" })
 
+vim.keymap.set("n", "<leader>n", "<cmd>setlocal number!<cr>", { desc = "Toggle line numbers" })
+
 vim.keymap.set("n", "<leader>v", "<cmd>vsplit<cr>", { desc = "Verical split" })
 
 vim.keymap.set("n", "<leader>tv", function()
@@ -99,15 +101,6 @@ vim.keymap.set("n", "<leader>fg", function()
 end, { desc = "Telescope live grep" })
 vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "Telescope buffers" })
 vim.keymap.set("n", "<leader>fh", builtin.help_tags, { desc = "Telescope help tags" })
-
--- -- neotree
--- vim.keymap.set("", "<leader>n", function()
--- 	if vim.bo.filetype == "neo-tree" then
--- 		vim.cmd("wincmd p")
--- 	else
--- 		vim.cmd("Neotree focus")
--- 	end
--- end, { desc = "Open file tree explorer" })
 
 -- oil
 vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory with oil" })
